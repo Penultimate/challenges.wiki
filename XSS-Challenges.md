@@ -18,8 +18,6 @@ if (redirect.indexOf(site) > -1 && redirect.split("://")[1].split("/")[0] === si
 
 ## Solutions
 
-The solution requires `https://penultimate.github.io` to be located in the payload since 
-
 ```
 https://penultimate.github.io/challenges/XSS/000000-xss?redirect=javascript:alert`https://penultimate.github.io/`
 
