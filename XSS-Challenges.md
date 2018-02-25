@@ -104,7 +104,7 @@ javaſcript:URL['\143\157\156\163\164\162\165\143\164\157\162']('\141\154\145\16
 [@filedescriptor](https://twitter.com/filedescriptor) submitted the following 89-character solution:
 
 ```js
-javascript:'\74\163\166\147\40\157\156\154\157\141\144\75\141\154\145\162\164\50\61\51\76'
+javaſcript:'\74\163\166\147\40\157\156\154\157\141\144\75\141\154\145\162\164\50\61\51\76'
 ```
 
 DrStache ([@DrStache_](https://twitter.com/DrStache_)) also submitted an beautiful solution where they used variables to reduce the size of the JSFuck payload.
