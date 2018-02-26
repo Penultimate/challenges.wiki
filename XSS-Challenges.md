@@ -101,7 +101,7 @@ javaſcript:CSS['\143\157\156\163\164\162\165\143\164\157\162']('\141\154\145\16
 javaſcript:URL['\143\157\156\163\164\162\165\143\164\157\162']('\141\154\145\162\164()')()
 ```
 
-[@filedescriptor](https://twitter.com/filedescriptor) submitted the following 89-character solution:
+[@filedescriptor](https://twitter.com/filedescriptor) submitted the following 89-character solution (Please note, this can be made shorter):
 
 ```js
 javaſcript:'\74\163\166\147\40\157\156\154\157\141\144\75\141\154\145\162\164\50\61\51\76'
@@ -111,4 +111,10 @@ DrStache ([@DrStache_](https://twitter.com/DrStache_)) also submitted an beautif
 
 ```js
 javaſcript:Ð=[],Ř=+!+Ð,ˍ=Ř+Ř+Ř,Š=!!Ð+Ð,Ť=!Ð+Ð,Ǎ=(!Ð+{})[Ř+[+Ð]],Č=(Ð+{})[Ř],Ȟ=Š[Ř],Ě=Š[+Ð],_=Ť[ˍ]+Č+Ȟ+Ě,ǰ=Ð[_]+Ð,š=Ð[Ð]+Ð,Ð[_][Ǎ+Č+(š)[Ř]+Ť[ˍ]+Ě+Ȟ+(š)[+Ð]+Ǎ+Ě+Č+Ȟ](Ť[Ř]+Ť[Ř+Ř]+Š[ˍ]+Ȟ+Ě+ǰ[Ř+[ˍ]]+ǰ[Ř+[ˍ+Ř]])()
+```
+
+[@z33_5h4n](https://twitter.com/z33_5h4n) used [katakana.js](https://github.com/aemkei/katakana.js).
+
+```js
+javascrıpt:([,ウ,,,,ア]=[]+{},[ネ,ホ,ヌ,セ,,ミ,ハ,ヘ,,,ナ]=[!!ウ]+!ウ+ウ.ウ)[ツ=ア+ウ+ナ+ヘ+ネ+ホ+ヌ+ア+ネ+ウ+ホ][ツ](ミ+ハ+セ+ホ+ネ+'(-~ウ)')()
 ```
